@@ -1,5 +1,16 @@
 ## Changelog
 
+## Changelog
+
+### 1.2.1 - 2026-12-22
+* Group payment methods in redirection configuration
+* Remove the shipping email field requirement
+
+#### Environment (Development, QA validation)
+Magento version: 2.4.9, 2.4.8
+Hyvä Theme:  1.5.7
+
+
 ### 1.2.0 - 2025-09-26
 * Widget integration
 * Sharing WidgetApi js cross Monext_HyvaPayline and Monext_Payline

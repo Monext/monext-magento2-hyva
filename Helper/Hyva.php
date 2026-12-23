@@ -14,7 +14,7 @@ class Hyva extends AbstractHelper
         'street',
         'city',
         'postcode',
-        'country_id',
+        'country_id'
     ];
 
 

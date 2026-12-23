@@ -9,19 +9,13 @@
             <span><?= __($block->getRedirectMessage()) ?></span>
         </div>
         <br/>
-        <ul id="payline-contracts-redirect"  x-data="paylineCptRedirectComponent"
+        <ul id="payline-contracts-redirect"
+            x-data="paylineCptRedirectComponent"
+            class="flex items-center gap-4 flex-wrap mb-3 p-4 bg-gray-100 rounded-lg"
         >
             <?php foreach ($block->getContracts() as $contract): ?>
-                <li class="flex items-center my-2 p-4 bg-gray-100 rounded-lg has-[:checked]:bg-gray-200">
-                    <input type="radio"
-                           name="payment[payline_payments_standard][contract_id]"
-                           class="radio"
-                           id="payline_payments_standard_contract_id_<?= $escaper->escapeHtmlAttr($contract['id']); ?>"
-                           value="<?= $contract['number'] ?>"/>
-                    <label for="payline_payments_standard_contract_id_<?= $escaper->escapeHtmlAttr($contract['id']); ?>" class="flex items-center justify-between px-4 w-full">
-                        <span><?= $escaper->escapeHtml($contract['label']); ?></span>
-                        <img src="<?= $escaper->escapeHtmlAttr($contract['logo']); ?>" alt="<?= $escaper->escapeHtmlAttr($contract['label']); ?>"/>
-                    </label>
+                <li>
+                    <img src="<?= $escaper->escapeHtmlAttr($contract['logo']); ?>" alt="<?= $escaper->escapeHtmlAttr($contract['label']); ?>" title="<?= $escaper->escapeHtmlAttr($contract['label']); ?>"/>
                 </li>
             <?php endforeach; ?>
         </ul>

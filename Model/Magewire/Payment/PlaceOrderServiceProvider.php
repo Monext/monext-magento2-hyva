@@ -100,9 +100,7 @@ class PlaceOrderServiceProvider extends AbstractPlaceOrderService
         }
         /** @var   \Magento\Quote\Api\Data\PaymentInterface $payment */
         $payment = $this->sessionCheckout->getQuote()->getPayment();
-        if(strpos($payment->getMethod(), 'payline_web_payment_') === false ||
-            ! $payment->getAdditionalInformation('contract_number')
-        ) {
+        if(strpos($payment->getMethod(), 'payline_web_payment_') === false) {
             throw new Exception('Payment method or contract_number is are not valid to place Payline order');
         }
 

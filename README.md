@@ -23,9 +23,9 @@ This plugin allows you to use the Monext payment system with the Hyva Checkout.
 ### Requirements
 
 This module depends on:
-- Monext_Payline module
-- The Hyva default theme
-- Hyva_Checkout module
+- The [Monext Payline](https://github.com/Monext/monext-magento2) module
+- The [Hyva Checkout](https://www.hyva.io/hyva-checkout.html) module
+- The [Hyva default theme](https://github.com/hyva-themes/magento2-default-theme)
 
 
 ### Installation process
